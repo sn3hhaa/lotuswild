@@ -60,6 +60,12 @@ Even the birdsong and music are calculated from maths. The film was then rendere
 |:---:|:---:|:---:|
 | <img src="docs/media/blender_lotus.jpg" width="280"><br><sub>Lotus</sub> | <img src="docs/media/blender_tree.jpg" width="280"><br><sub>Tree with roots</sub> | <img src="docs/media/blender_valley.jpg" width="280"><br><sub>The valley</sub> |
 
+## The code
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="docs/media/code_lotus.jpg" width="280"><br><sub>Lotus petals (Python)</sub> | <img src="docs/media/code_tree.jpg" width="280"><br><sub>Tree growth (Python)</sub> | <img src="docs/media/code_waterfall.jpg" width="280"><br><sub>Waterfall shader (GLSL)</sub> |
+
 ## The videos
 
 | Video | Length | What it shows |
@@ -67,6 +73,9 @@ Even the birdsong and music are calculated from maths. The film was then rendere
 | [Film](film/lotuswild_cinematic_1080p60.mp4) | 1:22 | The finished film: eight shots, 4,920 frames rendered one by one, with an original score. |
 | [Timelapse](film/lotuswild_timelapse_1080p.mp4) | 4:37 | The build in 18 stages, cut from real recordings of the coding session, Blender and the live 3D scene. |
 | [Code, Blender, final](film/lotuswild_code_blender_final.mp4) | 0:50 | The three sides playing together: valley, trees, lotus, waterfall, forest. |
+
+**Full quality:** the copies above are compressed to fit GitHub's file limit. The full-quality versions are in the
+[v1.0 release](https://github.com/sn3hhaa/lotuswild/releases/tag/v1.0).
 
 The timelapse uses only genuine footage, and each pane shows when it was recorded. Some Blender footage is a tour of the
 finished models filmed later the same morning, and the water-shader stage shows an earlier version of the falls. In the
@@ -174,10 +183,12 @@ blender/             lotuswild.blend and the Python scripts that generate every 
 film/                the finished film, timelapse and three-side video
 tools/audio/         synthesiser for the soundscape and music
 tools/film/          frame-by-frame film renderer, encoder and labels
+tools/timelapse/     timelapse editor and token counter
+tools/social/        code pictures and the three-side video
 docs/                credits and README media
 ```
 
-Raw recordings (1.4 GB), rendered frames and full-quality masters stay local and are not committed.
+Raw recordings and individual rendered frames are not included.
 
 ## Credits and licence
 
