@@ -1,5 +1,5 @@
 #!/bin/bash
-# Final film: 1080p60 H.264 from the rendered frames, original soundtrack, labels from .cache/soc/label.png (tools/social/label.html). Two halves run at once on the processor, then join without re-encoding. $1 = output
+# Final film: 1080p60 H.264 from the rendered frames, original soundtrack, labels from .cache/soc/label.png (tools/film/label.html). Two halves run at once on the processor, then join without re-encoding. $1 = output
 cd "$(dirname "$0")/../.."; n=$(ls .cache/frames_1080p60 | grep -c "jpg$"); echo "frames $n"; [ "$n" = 4920 ] || exit 1; T=.cache/enc; mkdir -p $T
 part() { ffmpeg -v error -y -framerate 60 -start_number $1 -i .cache/frames_1080p60/%05d.jpg -i .cache/soc/label.png -frames:v 2460 -filter_complex "[0:v]scale=in_range=full:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709:flags=accurate_rnd+full_chroma_int,format=yuv420p[a];[1:v]scale=out_range=tv:out_color_matrix=bt709,format=yuva420p[b];[a][b]overlay=format=yuv420[v]" -map "[v]" -c:v libx264 -preset medium -crf 19 -profile:v high -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -threads 5 $T/$2.mp4; }
 part 0 a & P1=$!; part 2460 b & P2=$!; ffmpeg -v error -y -i .cache/aud/film_mix.wav -t 82 -af "loudnorm=I=-16:TP=-1.5:LRA=14,aresample=48000" -c:a aac -b:a 256k $T/s.m4a & P3=$!

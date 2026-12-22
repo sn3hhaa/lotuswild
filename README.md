@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="docs/media/banner.jpg" alt="The hidden waterfall, rendered from the live Three.js world" width="100%">
+  <img src="docs/media/banner.jpg" alt="Pink lotus flowers on a dark forest pond, a frame from the film" width="100%">
 </p>
 
 <h1 align="center">LOTUSWILD — THE HIDDEN WATERS</h1>
 
 <p align="center">
-  <i>A forest you can walk through in the browser. Every tree, petal, waterfall and bird call is made by code.</i>
+  <i>A short film made entirely with code. Every tree, petal, waterfall, bird call and camera move.</i>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
   <a href="film/lotuswild_cinematic_1080p60.mp4"><b>▶ Watch the film</b></a> &nbsp;·&nbsp;
   <a href="film/lotuswild_timelapse_1080p.mp4"><b>▶ Watch the timelapse</b></a> &nbsp;·&nbsp;
   <a href="film/lotuswild_code_blender_final.mp4"><b>▶ Code, Blender, final</b></a> &nbsp;·&nbsp;
-  <a href="#run-it">Run it</a> &nbsp;·&nbsp;
+  <a href="#how-it-was-made">How it was made</a> &nbsp;·&nbsp;
   <a href="docs/ASSET_CREDITS.md">Credits</a>
 </p>
 
@@ -29,49 +29,43 @@
 
 ## What it is
 
-A hidden valley with a lotus pond, a winding stream and a waterfall breaking over a cliff, under tall trees with
-sunlight coming through the mist. You can watch an 82-second camera journey through it, or walk around it yourself.
+LOTUSWILD is an 82-second cinematic film of a hidden valley: a misty forest, a lotus pond, a winding stream and a
+waterfall breaking over a cliff. **No camera, no stock footage and no video-generation AI were used. It is all code.**
 
-Nothing was downloaded: no stock models, textures, footage or sounds. Python scripts build the models in Blender, GLSL
-shaders draw the water and light, and even the birdsong and music are calculated from maths.
-
-<p align="center">
-  <img src="docs/media/code_blender_final.gif" alt="The waterfall as code, as a Blender model and in the final film" width="760"><br>
-  <sub>The waterfall, three ways: its shader code · the Blender model · the final film</sub>
-</p>
+Python scripts build the models in Blender, shaders draw the water and light, and the camera follows a scripted route.
+Even the birdsong and music are calculated from maths. The film was then rendered one frame at a time, 4,920 in total.
 
 | | |
 |:---:|:---:|
-| <img src="docs/media/final_1_forest.jpg" width="430"><br><sub>Forest path</sub> | <img src="docs/media/final_2_pond.jpg" width="430"><br><sub>The pond</sub> |
-| <img src="docs/media/final_3_lotus.jpg" width="430"><br><sub>Lotus flowers</sub> | <img src="docs/media/final_6_valley.jpg" width="430"><br><sub>The valley</sub> |
+| <img src="docs/media/final_pond.jpg" width="430"><br><sub>The pond</sub> | <img src="docs/media/final_waterfall.jpg" width="430"><br><sub>The waterfall</sub> |
+| <img src="docs/media/final_forest.jpg" width="430"><br><sub>The forest path</sub> | <img src="docs/media/final_lotus.jpg" width="430"><br><sub>Lotus flowers</sub> |
 
 ## Code → Blender → final
 
 <p align="center">
-  <img src="docs/media/lotus_code_blender_final.jpg" alt="Lotus: code, Blender model, final render" width="100%">
+  <img src="docs/media/lotus_code_blender_final.jpg" alt="Lotus: code, Blender model, final film" width="100%">
 </p>
 <p align="center">
-  <img src="docs/media/waterfall_code_blender_final.jpg" alt="Waterfall: code, Blender model, final render" width="100%">
+  <img src="docs/media/tree_code_blender_final.jpg" alt="Tree: code, Blender model, final film" width="100%">
+</p>
+<p align="center">
+  <img src="docs/media/waterfall_code_blender_final.jpg" alt="Waterfall: code, Blender model, final film" width="100%">
 </p>
 
-<details>
-<summary><b>More from Blender</b></summary>
-<br>
+<p align="center"><a href="film/lotuswild_code_blender_final.mp4"><b>▶ Watch all three sides playing together</b></a></p>
 
-| | |
-|:---:|:---:|
-| <img src="docs/media/blender_1_lotus.jpg" width="430"><br><sub>Lotus</sub> | <img src="docs/media/blender_2_tree.jpg" width="430"><br><sub>Tree with roots</sub> |
-| <img src="docs/media/blender_3_waterfall.jpg" width="430"><br><sub>Waterfall</sub> | <img src="docs/media/blender_4_wireframe.jpg" width="430"><br><sub>Wireframe</sub> |
-| <img src="docs/media/blender_5_valley.jpg" width="430"><br><sub>Valley</sub> | <img src="docs/media/blender_6_ecosystem.jpg" width="430"><br><sub>Geometry Nodes ecosystem</sub> |
+## In Blender
 
-</details>
+| | | |
+|:---:|:---:|:---:|
+| <img src="docs/media/blender_lotus.jpg" width="280"><br><sub>Lotus</sub> | <img src="docs/media/blender_tree.jpg" width="280"><br><sub>Tree with roots</sub> | <img src="docs/media/blender_valley.jpg" width="280"><br><sub>The valley</sub> |
 
 ## The videos
 
 | Video | Length | What it shows |
 |---|---:|---|
-| [Film](film/lotuswild_cinematic_1080p60.mp4) | 1:22 | Eight shots, 4,920 frames, rendered one by one from the same world you can walk in, with the original score. |
-| [Timelapse](film/lotuswild_timelapse_1080p.mp4) | 4:37 | The build in 18 stages, cut from real recordings of the coding session, Blender and the browser. |
+| [Film](film/lotuswild_cinematic_1080p60.mp4) | 1:22 | The finished film: eight shots, 4,920 frames rendered one by one, with an original score. |
+| [Timelapse](film/lotuswild_timelapse_1080p.mp4) | 4:37 | The build in 18 stages, cut from real recordings of the coding session, Blender and the live 3D scene. |
 | [Code, Blender, final](film/lotuswild_code_blender_final.mp4) | 0:50 | The three sides playing together: valley, trees, lotus, waterfall, forest. |
 
 The timelapse uses only genuine footage, and each pane shows when it was recorded. Some Blender footage is a tour of the
@@ -85,20 +79,17 @@ flowchart LR
   PY["Python<br/>generators"]
   BL["Blender<br/>models · scatter · camera"]
   GL["GLB models<br/>PNG textures"]
-  TS["Three.js world<br/>TypeScript · GLSL"]
+  TS["Three.js scene<br/>TypeScript · GLSL"]
   SY["Python synth<br/>5 sound layers"]
-  WEB["🌿 Walkable forest"]
   FR["Puppeteer<br/>4,920 frames"]
   FF["FFmpeg"]
   FILM["🎬 Film<br/>82 s"]
-  PY --> BL --> GL --> TS --> WEB
-  SY --> TS
-  TS --> FR --> FF --> FILM
+  PY --> BL --> GL --> TS --> FR --> FF --> FILM
   SY --> FF
   classDef make fill:#f7e3ea,stroke:#c4657f,color:#2b2b2b
   classDef out fill:#e2efe9,stroke:#2f5d50,color:#2b2b2b
   class PY,BL,GL,SY make
-  class WEB,FILM out
+  class FILM out
 ```
 
 | Part | How it works |
@@ -120,17 +111,17 @@ pond, stream, waterfall and music**.
 
 - Birds sing in five styles: thrush, tit, warbler, dove and wren.
 - The score has warm string-like pads, a soft piano and harp melody, and a breathy flute.
-- While you walk, each body of water gets louder as you get closer.
+- Each body of water gets louder as the camera moves closer to it.
 
 ## Tech stack
 
 | Where | Tools |
 |---|---|
-| 3D world | Three.js 0.188, WebGL, TypeScript, Vite |
+| Scene and rendering | Three.js 0.188, TypeScript, Vite |
 | Shaders | GLSL |
 | Models and textures | Blender 5.2.3, Python, numpy, Draco-compressed GLB |
-| Sound and music | Python, numpy, Web Audio |
-| Film and timelapse | Puppeteer with Chrome, FFmpeg |
+| Sound and music | Python, numpy |
+| Film frames and editing | Puppeteer, FFmpeg |
 | AI model | Claude Opus 5.6 (`claude-opus-5-6`) in Claude Code |
 | Computer | One Windows laptop with an RTX 3050 (6 GB) |
 
@@ -150,25 +141,16 @@ used at a distance.
 
 Token counts come from the session's own usage records. The labels in the videos show 46.1M, the count when they were made.
 
-## Run it
+## Rebuild it
 
-Requires Node 22+ and a browser with WebGL 2. A dedicated graphics card is recommended.
+The finished videos are in [`film/`](film), so nothing needs installing to watch them. To work on the scene yourself, you
+need Node 22+ and a dedicated graphics card:
 
 ```bash
 npm install
-npm run dev        # open http://127.0.0.1:5847
-npm run build      # type-check and write a production build to dist/
+npm run dev        # opens the live scene the film is rendered from
+npm run build      # type-check and build
 ```
-
-Choose **Watch the film** or **Walk the forest**.
-
-| Control | Action |
-|---|---|
-| W A S D or arrows | Move |
-| Drag | Look around |
-| Q and E | Lower or raise yourself |
-| Shift | Move faster |
-| H | Hide or show the controls |
 
 **Open the Blender scene:** [`blender/lotuswild.blend`](blender/lotuswild.blend), in Blender 5.2 or newer. Keep it inside
 the repository so it finds its textures.
@@ -180,22 +162,18 @@ import sys; sys.path.insert(0, r"path/to/repo/blender")
 import generate_lotus; generate_lotus.run()    # rewrites public/models/lotus.glb
 ```
 
-**Render the film (Windows):** needs Chrome and FFmpeg. The capture scripts were written for the original computer, so check
-the program paths inside them first.
+**Render the film:** with Chrome and FFmpeg installed and `npm run dev` running, open the scene in a Chrome window started with
+`--remote-debugging-port=9477` and its own `--user-data-dir`, at `http://127.0.0.1:5847/?fps=4`, then run `npm run render`. It saves the film frame by frame.
 
 ## Repository layout
 
 ```
-src/                 the walkable world: core, environment, shaders, wildlife, cinematic, audio
-public/              what the browser loads: models, textures, terrain data, sound, Draco decoder
+src/                 the film's 3D scene: core, environment, shaders, wildlife, cinematic, audio
+public/              what the scene loads: models, textures, terrain data, sound, Draco decoder
 blender/             lotuswild.blend and the Python scripts that generate every model and texture
 film/                the finished film, timelapse and three-side video
 tools/audio/         synthesiser for the soundscape and music
-tools/film/          frame-by-frame film renderer and encoder
-tools/timelapse/     timelapse editor and token counter
-tools/capture/       window recorders and the live Blender link used during development
-tools/social/        code pictures and the three-side video
-tools/dev/           small test and comparison helpers
+tools/film/          frame-by-frame film renderer, encoder and labels
 docs/                credits and README media
 ```
 

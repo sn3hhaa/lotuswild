@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "LOTUSWILD - The Hidden Waters. Procedural forest in Three.js with Blender-generated assets. Creator: X @sn3hhaa",
+  "description": "LOTUSWILD: The Hidden Waters. A cinematic forest film made entirely with code.",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

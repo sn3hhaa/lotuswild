@@ -42,3 +42,10 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+
+# --- Development helpers kept on the original computer only -----------------
+tools/capture/
+tools/dev/
+tools/social/
+tools/timelapse/
+blender/live_bridge.py
