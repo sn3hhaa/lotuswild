@@ -79,7 +79,8 @@ Even the birdsong and music are calculated from maths. The film was then rendere
 
 The timelapse uses only genuine footage, and each pane shows when it was recorded. Some Blender footage is a tour of the
 finished models filmed later the same morning, and the water-shader stage shows an earlier version of the falls. In the
-three-side video the typing is an animation of the project's real code, not a screen recording.
+three-side video the typing is an animation of the project's real code, not a screen recording, and the
+Blender side is rendered from the project's own Blender file.
 
 ## How it was made
 
