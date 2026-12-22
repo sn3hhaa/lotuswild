@@ -1,0 +1,44 @@
+# --- Secrets -------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# --- Claude Code local (machine-specific) settings ------------------------
+.claude/
+
+# --- Node ----------------------------------------------------------------
+node_modules/
+npm-debug.log*
+
+# --- Python / Blender leftovers -------------------------------------------
+__pycache__/
+*.py[cod]
+*.blend[0-9]
+*.blend@
+blender/queue/
+
+# --- Build outputs, caches, logs, temp -------------------------------------
+dist/
+.cache/
+*.log
+*.tmp
+
+# --- Raw development recordings and working outputs (large, stay local) ----
+recordings/
+output/
+*.mkv
+*.mp4
+*.wav
+
+# The finished videos are published in film/ -- the only videos in the repository.
+!film/*.mp4
+
+# --- OS / editor -----------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

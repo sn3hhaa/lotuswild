@@ -1,0 +1,20 @@
+[
+{"title":"Initial scene setup","dur":12,"L":[["transcript","051210","051430"]],"R":[["blender","051235","051420"]]},
+{"title":"Terrain blockout","dur":17,"L":[["transcript","051440","051900"]],"R":[["blender","051820","051835",0.2],["blender","083234","083250",0.55],["blender","051912","051930",0.25]]},
+{"title":"Tree modelling","dur":18,"L":[["transcript","052050","052700"]],"R":[["blender","052105","052440",0.2],["blender","083252","083321",0.8]]},
+{"title":"Procedural vegetation","dur":16,"L":[["transcript","052706","052945"]],"R":[["blender","083323","083341"]]},
+{"title":"Lotus flower modelling","dur":16,"L":[["transcript","053000","053300"]],"R":[["blender","083357","083421"]]},
+{"title":"Lily pad generation","dur":14,"L":[["transcript","053937","054015"]],"R":{"top":[["blender","083423","083432"]],"bottom":[["film",33,37]]}},
+{"title":"Pond construction","dur":15,"L":[["transcript","054016","054225"]],"R":{"top":[["blender","083434","083442"]],"bottom":[["film",22,27]]}},
+{"title":"Water shader development","dur":17,"L":[["transcript","053309","053504"]],"R":[["threejs","054500","054635",0.3],["film",27,31,0.35],["film",49,52,0.35]]},
+{"title":"Forest stream","dur":16,"L":[["transcript","054629","054834"]],"R":{"top":[["blender","083443","083452",0.5],["blender","053245","053255",0.5]],"bottom":[["film",44,50]]}},
+{"title":"Rock formations","dur":15,"L":[["transcript","055751","055905"]],"R":[["blender","083453","083510"]]},
+{"title":"Waterfall construction","dur":20,"L":[["transcript","061525","061951"]],"R":{"top":[["blender","053700","053712",0.2],["blender","083512","083530",0.8]],"bottom":[["film",55,62]]}},
+{"title":"Wildlife creation","dur":14,"L":[["transcript","052828","052947"]],"R":[["blender","083531","083542"]]},
+{"title":"Lighting","dur":19,"L":[["claude","055157","055235",0.4],["transcript","054902","055045",0.6]],"R":[["threejs","054500","054530",0.15],["threejs","055056","055115",0.2],["threejs","055248","055330",0.2],["threejs","061118","061153",0.2],["film",3.2,6.5,0.25]]},
+{"title":"Environmental animation","dur":15,"L":[["transcript","061013","061149"]],"R":{"top":[["threejs","061243","061420"]],"bottom":[["film",64,69]]}},
+{"title":"Cinematic camera","dur":16,"L":[["transcript","061422","061521"]],"R":{"top":[["blender","083646","083727"]],"bottom":[["film",9,19]]}},
+{"title":"Final world integration","dur":18,"L":[["transcript","060209","060541"]],"R":{"top":[["blender","060310","060404",0.2],["blender","083636","083643",0.25],["blender","083557","083632",0.55]],"bottom":[["film",70,80]]}},
+{"title":"Final rendering","dur":16,"L":[["transcript","083745","083935"]],"R":[["film",12,18,0.4],["film",36,41,0.6]]},
+{"title":"LOTUSWILD complete","dur":15,"final":[[25.5,28.5],[37,40],[58,61.5],[76,80.7]]}
+]

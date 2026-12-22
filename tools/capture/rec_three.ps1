@@ -1,0 +1,3 @@
+# Resume recording of my open Three.js window (and keep it un-minimised)
+Set-Location (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent); $p=Get-Process -Id ([int]((Get-Content recordings\logs\three.pid -Raw) -replace '[^0-9]','')); $h=$p.MainWindowHandle
+$r=Start-Process powershell -PassThru -WindowStyle Hidden -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File tools\capture\record_window.ps1 -Name threejs -Hwnd $h"; $k=Start-Process powershell -PassThru -WindowStyle Hidden -ArgumentList '-NoProfile -ExecutionPolicy Bypass -File tools\capture\keep_visible.ps1'; "hwnd=$h title=$($p.MainWindowTitle) rec=$($r.Id) keep=$($k.Id)"

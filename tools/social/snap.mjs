@@ -1,0 +1,4 @@
+// HTML page -> PNG on the processor (no GPU): node tools/social/snap.mjs in.html out.png w h [hash] [scale]
+import puppeteer from 'puppeteer-core'; import { pathToFileURL } from 'url'; import path from 'path';
+const [i, o, w, h, hash = '', s = 1] = process.argv.slice(2); const b = await puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true, args: ['--disable-gpu', '--allow-file-access-from-files'] });
+const p = await b.newPage(); p.on('pageerror', e => console.log('ERR', e.message)); p.on('requestfailed', r => console.log('MISSING', r.url())); await p.setViewport({ width: +w, height: +h, deviceScaleFactor: +s }); await p.goto(pathToFileURL(path.resolve(i)).href + (hash ? '#' + encodeURIComponent(hash) : ''), { waitUntil: 'load' }); await p.evaluate(() => document.fonts.ready); await p.screenshot({ path: o, omitBackground: true }); await b.close(); console.log('ok', o);

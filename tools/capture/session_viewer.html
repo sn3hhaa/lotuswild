@@ -1,0 +1,20 @@
+<!doctype html><meta charset=utf-8><title>LOTUSWILD session transcript</title>
+<style>*{box-sizing:border-box}body{margin:0;height:100vh;background:#111613;color:#cfd8d0;font:13px/1.5 Consolas,monospace;display:grid;grid-template-rows:auto 1fr auto;overflow:hidden}
+header{padding:9px 14px;background:#171e1a;display:flex;justify-content:space-between;color:#8fa396}header b{color:#e6ede7;font-weight:600}
+#feed{overflow:hidden;padding:6px 14px 0;display:flex;flex-direction:column;justify-content:flex-end;min-height:0}
+.say{color:#f0f4f0;font:14px/1.5 "Segoe UI",sans-serif;margin:8px 0;max-width:70ch;white-space:pre-wrap;flex:none}.out{color:#7f9185;white-space:pre-wrap;max-height:92px;overflow:hidden;flex:none;margin:2px 0 6px 12px;word-break:break-all}
+.code{flex:none;margin:6px 0;background:#0c100e;border:1px solid #24302a;border-radius:6px;overflow:hidden}.code>h4{margin:0;padding:5px 10px;font:600 12px Consolas;color:#f2a7bf;background:#18211c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.code>div{max-height:560px;overflow:hidden}.code.old>div{max-height:70px}pre{margin:0;padding:6px 10px;white-space:pre;counter-reset:l}pre i{font-style:normal;display:block;min-height:1.5em}pre i:before{counter-increment:l;content:counter(l);display:inline-block;width:3.2em;color:#46554c}
+.c{color:#6b7f72}.s{color:#d9c58b}.k{color:#8fc7a6}.n{color:#e79ab4}footer{padding:8px 14px;background:#171e1a;color:#8fa396;display:flex;justify-content:space-between}</style>
+<header><span><b>Claude Code</b> &nbsp;live session transcript</span><span id=m></span></header><div id=feed></div><footer><span id=t></span><span id=clk></span></footer>
+<script>
+const feed=document.getElementById('feed'),esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');let first,boot;
+const KW=/\b(import|from|export|const|let|var|function|return|for|if|else|while|class|new|def|in|not|and|or|float|vec[234]|uniform|varying|void|mat[34]|await|async|with|as|lambda|elif|this|self)\b/g;
+function hl(l){const p=[];l=l.replace(/(\/\/.*$|(?:^|\s)#\s.*$)|("[^"]*"|'[^']*'|`[^`]*`)/g,(m,c,s)=>{p.push([c?'c':'s',m]);return '\u0001'+String.fromCharCode(0xE000+p.length-1)});l=esc(l).replace(KW,'<span class=k>$1</span>').replace(/\b(\d+\.?\d*)\b/g,'<span class=n>$1</span>');return l.replace(/\u0001([\uE000-\uF8FF])/g,(m,q)=>{const x=p[q.charCodeAt(0)-0xE000];return `<span class=${x[0]}>${esc(x[1])}</span>`})}
+let q=[],busy=false;function add(e){feed.querySelectorAll('.code').forEach(c=>c.classList.add('old'));const d=document.createElement('div');d.className=e.k;
+if(e.k==='code'){d.innerHTML=`<h4>${esc(e.tool+'  '+e.title)}</h4><div><pre>${e.body.split('\n').slice(0,1200).map(l=>`<i>${hl(l)}</i>`).join('')}</pre></div>`}else d.textContent=e.body;feed.append(d);while(feed.children.length>14)feed.firstChild.remove();
+if(e.k==='code'){const v=d.lastChild,h=v.scrollHeight-v.clientHeight;if(h>0){busy=true;const T=Math.min(45000,4000+h*4),s=performance.now();const iv=setInterval(()=>{const f=(performance.now()-s)/T;v.scrollTop=h*Math.min(1,f);if(f>=1||q.length>6){clearInterval(iv);busy=false;next()}},60);return}}}
+function next(){if(busy)return;const e=q.shift();if(e){add(e);if(!busy)setTimeout(next,250)}}
+const f=n=>n.toLocaleString('en-US');new EventSource('/events').onmessage=x=>{const {e,t,b}=JSON.parse(x.data);if(boot&&b!==boot)return location.reload();boot=b;first=t.first;m.textContent=t.model+' · Anthropic';document.getElementById('t').textContent=`fresh in ${f(t.input)}  cache write ${f(t.cacheWrite)}  cache read ${f(t.cacheRead)}  out ${f(t.output)}`;q.push(e);next()};
+const m=document.getElementById('m');setInterval(()=>{if(first){const s=(Date.now()-new Date(first))/1e3|0;clk.textContent=[s/3600|0,(s/60|0)%60,s%60].map(v=>String(v).padStart(2,'0')).join(':')}},1000)
+</script>

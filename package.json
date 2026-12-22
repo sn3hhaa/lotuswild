@@ -1,0 +1,25 @@
+{
+  "name": "lotuswild",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LOTUSWILD - The Hidden Waters. Procedural forest in Three.js with Blender-generated assets. Creator: X @sn3hhaa",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "render": "node tools/film/render_cinematic.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  },
+  "author": "@sn3hhaa (https://github.com/sn3hhaa)"
+}

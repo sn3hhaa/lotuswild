@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Cpath d=%27M8 2c2 3 3 5 0 11C5 7 6 5 8 2zM2 6c3 0 5 2 6 7-4 0-6-3-6-7zm12 0c-3 0-5 2-6 7 4 0 6-3 6-7z%27 fill=%27%23f0b7a9%27/%3E%3C/svg%3E"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LOTUSWILD: The Hidden Waters</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#0a0f0c;overflow:hidden;color:#e4ece2;font:16px/1.5 Georgia,"Times New Roman",serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#load{position:fixed;inset:auto 0 11vh;text-align:center;transition:opacity 1.1s}
+#track{width:220px;height:1px;background:#ffffff2b;margin:14px auto}#bar{height:1px;background:#e9a5bd;transform:scaleX(0);transform-origin:left}
+#intro{position:fixed;inset:0;opacity:0;pointer-events:none;transition:opacity 1.1s;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at 50% 55%,#07100b99,#07100b33 70%)}
+h1{font-weight:400;font-size:clamp(38px,8vw,104px);line-height:1;letter-spacing:.02em;margin:0}
+#intro p{margin:.7em 0 2.2em;font-style:italic;font-size:clamp(16px,1.6vw,21px);color:#c9d6c8}
+button{font:inherit;color:inherit;background:none;border:0;border-bottom:1px solid #e9a5bd66;padding:8px 2px;margin:0 16px;cursor:pointer;transition:border-color .2s,color .2s}button:hover{border-color:#e9a5bd;color:#fff}button:focus-visible{outline:2px solid #e9a5bd;outline-offset:5px}
+#hud{position:fixed;left:18px;right:18px;bottom:16px;display:flex;align-items:center;font-size:15px;opacity:0;pointer-events:none;transition:opacity .6s;text-shadow:0 1px 8px #000a}#hud button{margin:0 22px 0 0}#hint{margin-left:auto;color:#c9d6c8;text-align:right}
+.ready #load{opacity:0;pointer-events:none}.ready:not(.in):not(.dev) #intro{opacity:1;pointer-events:auto}.in #hud{opacity:1;pointer-events:auto}.in.idle #hud,.bare #hud{opacity:0!important;pointer-events:none}body[data-mode=film] #mFilm,body[data-mode=explore] #mWalk{border-color:#e9a5bd}body[data-mode=film] #hint{visibility:hidden}
+@media(max-width:700px){#hint{display:none}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body><canvas></canvas>
+<div id="load"><div id="status">Loading</div><div id="track"><div id="bar"></div></div></div>
+<div id="intro"><h1>Lotuswild</h1><p>The Hidden Waters</p><div><button id="film">Watch the film</button><button id="walk">Walk the forest</button></div></div>
+<div id="hud"><button id="mFilm">Film</button><button id="mWalk">Walk</button><button id="snd" aria-pressed="false">Sound off</button><span id="hint">WASD to move, drag to look, Q and E for height, Shift to hurry, H to hide this</span></div>
+<script type="module" src="/src/main.ts"></script></body></html>
