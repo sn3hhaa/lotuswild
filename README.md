@@ -14,7 +14,6 @@
   <img src="https://img.shields.io/badge/TypeScript_%2B_GLSL-Vite-2f5d50?style=flat-square" alt="TypeScript, GLSL and Vite">
   <img src="https://img.shields.io/badge/film-82_s_%C2%B7_1080p60-2b2b2b?style=flat-square" alt="82 second film, 1080p60">
   <img src="https://img.shields.io/badge/stock_assets-0-2f5d50?style=flat-square" alt="No stock assets">
-  <img src="https://img.shields.io/badge/metered_API_cost-%240-c4657f?style=flat-square" alt="No metered API cost">
 </p>
 
 <p align="center">
@@ -138,19 +137,6 @@ pond, stream, waterfall and music**.
 The models add up to 198 meshes and about 924,000 triangles in roughly 6 MB of GLB files, including the simpler versions
 used at a distance.
 
-## Total spend
-
-| | |
-|---|---:|
-| Metered API charges | **$0** (used on a Claude Team plan) |
-| Stock assets and paid generators | **$0** |
-| Tokens for the forest and the film | **46.1 M** |
-| — input | 45.7 M, of which 97% were cached re-reads |
-| — output | 0.39 M |
-| Tokens including the extra video, images and this repository | about 57 M |
-
-Token counts come from the session's own usage records. The labels in the videos show 46.1M, the count when they were made.
-
 ## Rebuild it
 
 The finished videos are in [`film/`](film), so nothing needs installing to watch them. To work on the scene yourself, you
@@ -184,7 +170,7 @@ blender/             lotuswild.blend and the Python scripts that generate every 
 film/                the finished film, timelapse and three-side video
 tools/audio/         synthesiser for the soundscape and music
 tools/film/          frame-by-frame film renderer, encoder and labels
-tools/timelapse/     timelapse editor and token counter
+tools/timelapse/     timelapse editor
 tools/social/        code pictures and the three-side video
 docs/                credits and README media
 ```
