@@ -5,7 +5,7 @@
 <h1 align="center">LOTUSWILD — THE HIDDEN WATERS</h1>
 
 <p align="center">
-  <i>A short film made entirely with code. Every tree, petal, waterfall, bird call and camera move.</i>
+  <i>A short film made with Blender and code. Every tree, petal, waterfall, bird call and camera move.</i>
 </p>
 
 <p align="center">
@@ -144,7 +144,7 @@ need Node 22+ and a dedicated graphics card:
 
 ```bash
 npm install
-npm run dev        # opens the live scene the film is rendered from
+npm run dev        # opens the scene the film is rendered from
 npm run build      # type-check and build
 ```
 
